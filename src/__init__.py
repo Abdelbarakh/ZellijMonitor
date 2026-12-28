@@ -1,0 +1,1 @@
+"""ZellijMonitor telemetry domain."""

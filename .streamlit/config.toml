@@ -1,0 +1,29 @@
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+baseRadius = "none"
+buttonRadius = "none"
+showWidgetBorder = true
+font = "sans-serif"
+headingFont = "monospace"
+
+[theme.light]
+primaryColor = "#007A64"
+backgroundColor = "#F5F7E9"
+secondaryBackgroundColor = "#E8F0D8"
+textColor = "#203831"
+borderColor = "#91A99A"
+linkColor = "#006D61"
+
+[theme.dark]
+primaryColor = "#55DEAA"
+backgroundColor = "#0D211E"
+secondaryBackgroundColor = "#173B32"
+textColor = "#DFF8E4"
+borderColor = "#3C7160"
+linkColor = "#70F0D4"
