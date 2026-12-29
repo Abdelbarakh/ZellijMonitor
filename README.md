@@ -10,6 +10,10 @@
   </p>
 </div>
 
+
+**Zellij Studio · [Project website](https://abdelbarakh.github.io/ZellijMonitor/)** · [Share feedback](https://github.com/Abdelbarakh/ZellijMonitor/issues)
+
+
 ## Overview
 
 ZellijMonitor is a local AI-agent observability playground. Inspect known tool calls, outcomes, p95 latency, token volume and estimated cost without connecting to a provider, submitting prompts or spending money.
@@ -120,3 +124,7 @@ This is an educational simulator, not a production observability system. There i
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Website
+
+[Public project showcase](https://abdelbarakh.github.io/ZellijMonitor/) presents actual screenshots and installation instructions. GitHub Pages serves static content only; run the Python application locally as documented above.
