@@ -10,6 +10,9 @@
   </p>
 </div>
 
+<!-- zellij-language-nav -->
+**English** · [العربية](docs/README_ar.md) · [Deutsch](docs/README_de.md) · [Français](docs/README_fr.md) · [हिन्दी](docs/README_hi.md) · [Español](docs/README_es.md) · [Português (Brasil)](docs/README_pt-BR.md) · [简体中文](docs/README_zh-CN.md) · [日本語](docs/README_ja.md) · [한국어](docs/README_ko.md)
+<!-- /zellij-language-nav -->
 
 **Zellij Studio · [Project website](https://abdelbarakh.github.io/ZellijMonitor/)** · [Share feedback](https://github.com/Abdelbarakh/ZellijMonitor/issues)
 
