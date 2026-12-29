@@ -81,3 +81,17 @@ Authenticated ingestion, redaction and tenant boundaries, measured throughput an
 ![Existing application capture from project repository; synthetic/demo data](../assets/desktop-dark.png)
 
 Existing application capture from the repository. It may show the full local edition rather than the separate browser implementation; it is not production evidence.
+
+
+## Portfolio QA snapshot — 29 December 2026
+
+Reviewed commit [`ec652a3a2991`](https://github.com/Abdelbarakh/ZellijMonitor/commit/ec652a3a29918ba4e734a3cd636cae0df10887eb). These are observed workflow outcomes for that commit, not a guarantee of current or production reliability.
+
+- [Publish project showcase](https://github.com/Abdelbarakh/ZellijMonitor/actions/runs/52546183678): **success**.
+- [Browser smoke tests](https://github.com/Abdelbarakh/ZellijMonitor/actions/runs/52546183693): **success**.
+- [Engineering quality](https://github.com/Abdelbarakh/ZellijMonitor/actions/runs/52546183490): **failure**.
+- [Tests](https://github.com/Abdelbarakh/ZellijMonitor/actions/runs/52546183555): **success**.
+
+The coverage/test jobs passed, but the dependency audit reported one known vulnerability in one package. The audit remains a failing gate; package identity and fixed version must be verified before remediation.
+
+[Portfolio case study](https://abdelbarakh.github.io/case-studies/zellijmonitor/) · [Engineering checks](ENGINEERING.md) · [Current Actions](https://github.com/Abdelbarakh/ZellijMonitor/actions)
