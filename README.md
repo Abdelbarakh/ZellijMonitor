@@ -10,6 +10,10 @@
   </p>
 </div>
 
+<!-- zellij-ci-status -->
+> **Working research preview — CI status (29 Dec 2026).** [Application tests passed](https://github.com/Abdelbarakh/ZellijMonitor/actions/runs/52431929335); the [live browser demo](https://abdelbarakh.github.io/ZellijMonitor/app/) is available. The **Engineering quality** badge is red because its dependency audit reports **one upstream Pillow 13.0.0 advisory** ([CVE-2026-137940](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9)), not because the application tests or coverage job failed. No patched release was listed at review time. [Exact failing job and technical explanation](docs/ENGINEERING.md#current-ci-status).
+<!-- /zellij-ci-status -->
+
 <!-- zellij-language-nav -->
 **English** · [العربية](docs/README_ar.md) · [Deutsch](docs/README_de.md) · [Français](docs/README_fr.md) · [हिन्दी](docs/README_hi.md) · [Español](docs/README_es.md) · [Português (Brasil)](docs/README_pt-BR.md) · [简体中文](docs/README_zh-CN.md) · [日本語](docs/README_ja.md) · [한국어](docs/README_ko.md)
 <!-- /zellij-language-nav -->
@@ -145,4 +149,4 @@ MIT. See [LICENSE](LICENSE).
 
 [Architecture](docs/ARCHITECTURE.md) · [Engineering checks](docs/ENGINEERING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
-The workflow badge reflects actual check status; coverage and audit reports are available in individual runs. This remains a research preview.
+The workflow badge reflects the aggregate result, including dependency auditing. See [current CI status and known advisory](docs/ENGINEERING.md#current-ci-status) for the exact failing job and verified passing checks. This remains a research preview.
