@@ -133,3 +133,8 @@ MIT. See [LICENSE](LICENSE).
 **[Launch the interactive browser edition](https://abdelbarakh.github.io/ZellijMonitor/app/)** — no installation or account required. This is a separate, browser-native implementation of the project's core workflow. It does not run the Python backend; the original full application is unchanged. See the browser page for feature differences.
 
 [Public project showcase](https://abdelbarakh.github.io/ZellijMonitor/) presents actual screenshots and installation instructions. GitHub Pages serves static content only; run the Python application locally as documented above.
+
+
+## Preview releases
+
+[Public pre-releases and source archives](https://github.com/Abdelbarakh/ZellijMonitor/releases) · [Release notes](docs/RELEASE_PREVIEW.md). The animated screenshot preview, when published, is attached to the pre-release; the browser application remains available from the live demo link above.
