@@ -25,3 +25,13 @@ A modular monolith is sufficient for a one-person educational workflow. SQLite p
 ## Future integration
 
 A production SDK would need authenticated ingestion, strict tenant boundaries, a separate persistence model, metric definitions, resource quotas, redaction policies, audit trails, data deletion policies and robust concurrency. These are non-goals for this release.
+
+## Data flow
+
+```mermaid
+flowchart LR
+  A[Synthetic metadata] --> B[Allowlisted validation]
+  B --> C[Bounded session storage]
+  C --> D[Aggregates and filters]
+  D --> E[Dashboard and export]
+```
